@@ -1,0 +1,16 @@
+{
+  "defaultModel": "gemini-2.5-pro",
+  "defaultProvider": "google",
+  "lastChangelogVersion": "0.67.68",
+  "theme": "cyberpunk",
+  "defaultThinkingLevel": "medium",
+  "packages": [
+    "npm:@samfp/pi-memory",
+    "npm:@mariozechner/pi-tui",
+    "npm:@mariozechner/pi-coding-agent",
+    "npm:@mariozechner/pi-ai",
+    "npm:@sinclair/typebox",
+    "npm:koffi",
+    "../package"
+  ]
+}

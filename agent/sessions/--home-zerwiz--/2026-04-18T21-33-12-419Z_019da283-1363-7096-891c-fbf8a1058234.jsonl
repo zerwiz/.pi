@@ -1,0 +1,5 @@
+{"type":"session","version":3,"id":"019da283-1363-7096-891c-fbf8a1058234","timestamp":"2026-04-18T21:33:12.419Z","cwd":"/home/zerwiz"}
+{"type":"model_change","id":"2a097427","parentId":null,"timestamp":"2026-04-18T21:33:12.649Z","provider":"ollama-remote","modelId":"qwen3.5:9b"}
+{"type":"thinking_level_change","id":"f5a9d2c8","parentId":"2a097427","timestamp":"2026-04-18T21:33:12.649Z","thinkingLevel":"medium"}
+{"type":"message","id":"46d1c92d","parentId":"f5a9d2c8","timestamp":"2026-04-18T21:33:19.741Z","message":{"role":"user","content":[{"type":"text","text":"https://github.com/zerwiz/way-of-pi"}],"timestamp":1776547999738}}
+{"type":"message","id":"866f3097","parentId":"46d1c92d","timestamp":"2026-04-18T21:33:22.620Z","message":{"role":"assistant","content":[],"api":"openai-completions","provider":"ollama-remote","model":"qwen3.5:9b","usage":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"totalTokens":0,"cost":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"total":0}},"stopReason":"aborted","timestamp":1776547999767,"errorMessage":"Operation aborted"}}
