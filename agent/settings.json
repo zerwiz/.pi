@@ -1,8 +1,8 @@
 {
-  "defaultModel": "gemini-2.5-pro",
-  "defaultProvider": "google",
-  "lastChangelogVersion": "0.67.68",
-  "theme": "cyberpunk",
+  "defaultModel": "qwen3.5:9b",
+  "defaultProvider": "ollama-remote",
+  "lastChangelogVersion": "0.68.0",
+  "theme": "dracula",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:@samfp/pi-memory",
@@ -11,6 +11,8 @@
     "npm:@mariozechner/pi-ai",
     "npm:@sinclair/typebox",
     "npm:koffi",
-    "../package"
+    "../package",
+    "npm:pi-mermaid",
+    "npm:pi-teams"
   ]
 }

@@ -3,11 +3,15 @@
     "openai": {
       "baseUrl": "https://minisforum-ai.craigema.com/v1",
       "api": "openai-chat",
-      "apiKey": "ollama",
+      "apiKey": "sk-no-key-required",
       "models": [
         {
+          "_launch": true,
+          "contextWindow": 131072,
           "id": "Nemotron-Cascade-2-30B-A3B.Q8_0.gguf",
-          "name": "remote Nemotron"
+          "name": "remote Nemotron",
+          "input": ["text", "image"],
+          "reasoning": true
         }
       ]
     },
@@ -56,20 +60,6 @@
           "id": "minimax-m2.5:cloud",
           "input": ["text"],
           "reasoning": true
-        }
-      ]
-    },
-    "ollama-local": {
-      "api": "openai-completions",
-      "apiKey": "ollama",
-      "baseUrl": "http://127.0.0.1:11434/v1",
-      "models": [
-        {
-          "_launch": true,
-          "contextWindow": 40960,
-          "id": "hf.co/TeichAI/Qwen3-14B-Claude-Sonnet-4.5-Reasoning-Distill-GGUF:Q4_K_M",
-          "input": ["text"],
-          "reasoning": true
         },
         {
           "_launch": true,
@@ -106,23 +96,10 @@
         },
         {
           "_launch": true,
-          "contextWindow": 52768,
-          "id": "qwen3.5:9b-32k",
-          "input": ["text", "image"],
-          "reasoning": true
-        },
-        {
-          "_launch": true,
           "contextWindow": 32768,
           "id": "qwen3.5:9b",
           "input": ["text"],
           "reasoning": true
-        },
-        {
-          "_launch": true,
-          "contextWindow": 6000,
-          "id": "nemotron-3-nano:4b",
-          "input": ["text"]
         },
         {
           "_launch": true,
@@ -172,8 +149,42 @@
         {
           "_launch": true,
           "contextWindow": 32768,
+          "id": "gemma4:e4b",
+          "input": ["text", "image"],
+          "reasoning": true
+        },
+        {
+          "_launch": true,
+          "contextWindow": 32768,
+          "id": "gemma4:26b",
+          "input": ["text", "image"],
+          "reasoning": true
+        },
+        {
+          "_launch": true,
+          "contextWindow": 32768,
           "id": "qwen3.5:9b",
           "input": ["text", "image"],
+          "reasoning": true
+        },
+        {
+          "_launch": true,
+          "contextWindow": 8192,
+          "id": "qwen-4bit:latest",
+          "input": ["text"]
+        },
+        {
+          "_launch": true,
+          "contextWindow": 262144,
+          "id": "MFDoom/deepseek-r1-tool-calling:8b",
+          "input": ["text"],
+          "reasoning": true
+        },
+        {
+          "_launch": true,
+          "contextWindow": 262144,
+          "id": "deepseek-r1:8b",
+          "input": ["text"],
           "reasoning": true
         }
       ]
